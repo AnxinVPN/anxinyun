@@ -3,9 +3,9 @@
 **自建服务器、自建节点的 VPN 订阅服务。横跨五大洲 · 10 个地区 · 46 个节点入口。邮箱注册，免费试一整天再决定。**
 
 [![Telegram](https://img.shields.io/badge/Telegram-频道-2CA5E0?logo=telegram&logoColor=white)](https://t.me/anxinyun_vpn)
-[![Android](https://img.shields.io/badge/App-Android_v1.1.0_已发布-3DDC84?logo=android&logoColor=white)](https://xn--9kqy92a0id.com/downloads/anxin-android-v1.1.0-arm64.apk)
+[![Android](https://img.shields.io/badge/App-Android_v1.3.13_已发布-3DDC84?logo=android&logoColor=white)](https://xn--9kqy92a0id.com/downloads/anxin-android-v1.3.13-arm64.apk)
 
-[🌐 官网](https://xn--9kqy92a0id.com/?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-home) · [🎁 免费试用一整天](https://xn--9kqy92a0id.com/login.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-trial) · [💰 套餐价格](https://xn--9kqy92a0id.com/pricing.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-pricing) · [🧪 检测你的网络出口](https://xn--9kqy92a0id.com/tools.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-tools)
+[🌐 官网](https://xn--9kqy92a0id.com/?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-home) · [🎁 免费试用一整天](https://xn--9kqy92a0id.com/login.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-trial) · [💰 套餐价格](https://xn--9kqy92a0id.com/pricing.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-pricing) · [🛡️ 为什么更贵：安全与匿名](https://xn--9kqy92a0id.com/security.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-security) · [🧪 检测你的网络出口](https://xn--9kqy92a0id.com/tools.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-tools)
 
 ---
 
@@ -51,15 +51,17 @@ Android 版已经可以下载使用了，详见下方。
 
 ---
 
-## 📱 官方 Android App（v1.1.0 已发布）
+## 📱 官方 Android App（v1.3.13 已发布）
 
 - 🔘 **一键连接**——打开就连，不碰配置文件
 - 🌍 **地区直接点**——10 个地区列表，不用记节点名
 - 📥 **订阅自动下发**——换设备不用重新折腾
-- 📊 **状态一目了然**——当前地区、连接时长、本次用量
+- 📊 **用量看得见**——本月已用按自然月统计，点开可看上下行与每日明细
+- 🧭 **入口自动切换**——连接前检测入口线路，某条不可达时自动换
+- 🎁 **邀请好友**——「我的」页复制专属邀请码，好友月付首单 5 折、年付首年 9 折
 
 **现在就能装**：
-**[⬇ 下载 Android 版 v1.1.0](https://xn--9kqy92a0id.com/downloads/anxin-android-v1.1.0-arm64.apk)**（约 88 MB · Android 7.0+ · 64 位 · 正式签名）
+**[⬇ 下载 Android 版 v1.3.13](https://xn--9kqy92a0id.com/downloads/anxin-android-v1.3.13-arm64.apk)**（约 88 MB · Android 7.0+ · 64 位 · 正式签名）
 
 安装三步：下载 APK → 点开安装（系统提示"未知来源"时允许本次安装）→ 登录后点连接。
 
@@ -67,9 +69,7 @@ Android 版已经可以下载使用了，详见下方。
 - 📱 **iOS 版在规划中**——需要 Mac 开发环境与 Apple 开发者账号
 - 🏪 **官方下载在官网**——本仓库与官网直链同一份文件，可核对 SHA-256
 
-不想装 App 也完全没问题：标准订阅链接支持 v2rayNG、Clash Verge、Shadowrocket 等主流客户端，功能一致。
-
-不想用 App 也完全没问题：标准订阅链接支持 v2rayNG、Clash Verge、Shadowrocket 等主流客户端，全平台通用。
+不想装 App 也完全没问题：标准订阅链接支持 v2rayNG、Clash Verge、Shadowrocket 等主流客户端，全平台通用、功能一致。
 
 详见 [App 说明](docs/app.md)。
 
@@ -98,7 +98,16 @@ Android 版已经可以下载使用了，详见下方。
 - **支持 USDT 等数字资产**——账单不经银行流水
 - **账户只留必要的**——订单、设备登记、安全事件，仅此而已
 
-我们不说"绝对匿名"这种话，因为任何联网服务都做不到。但我们把能做的都做满了：**你留下的痕迹，比用任何一家大厂产品都少。**
+**2026-11-29 又把安全架构收紧了一轮：**
+
+- **后台不直接对外开放**：只有通过 Cloudflare 这道门才能进来；别人绕过它直接找后台，会被挡在门外。
+- **订阅链接不存原文**：系统里只留一段对不上号的标记，就算数据被人偷走，也拼不出能直接用的链接。
+- **连接前核对身份**：地址固定在我们测过能用的入口，还会确认“是不是真的安心云”；本地网络被动手脚，也不会连到假入口。
+- **只记用了多少**：流量数字用来显示套餐余量；不记你访问了哪些网站、看了什么。
+
+我们不说"绝对匿名"，因为任何联网服务都做不到。我们把边界写清楚：账户侧仍会保留必要的订单、设备登记与安全事件记录（见[隐私政策](https://xn--9kqy92a0id.com/privacy.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-privacy)）；订阅地址本身仍是账户凭据，请勿公开分享。
+
+→ [为什么安心云更贵：安全与匿名的成本](https://xn--9kqy92a0id.com/security.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-security-story) ｜ [便宜的 VPN 省掉了什么](https://xn--9kqy92a0id.com/blog-why-vpn-security-costs-more.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-security-blog)
 
 ---
 
@@ -108,7 +117,8 @@ Android 版已经可以下载使用了，详见下方。
 |---|---|---|
 | 月付 | **$4.99/月** | **$7.99/月** |
 | 年付 | $47.88/年（折合 $3.99/月，**约省 20%**） | $71.88/年（折合 $5.99/月，**约省 25%**） |
-| 设备额度 | 3 台 | 5 台 |
+| 设备额度 | 5 台 | 10 台 |
+| 流量 | 不限量 | 不限量 |
 | 节点 | 10 地区 · 46 个入口（自建） | 同左 |
 
 $4.99 比九块九包月的贵，比免费的更贵。**但低价和免费的代价你迟早要付**：不明的日志政策、晚高峰偷偷上倍率、上游一跑路订阅就废——省下的几块钱，最后变成泄露的邮箱和重置的密码。
@@ -117,12 +127,13 @@ $4.99 比九块九包月的贵，比免费的更贵。**但低价和免费的代
 
 - 🏗️ **自建服务器与节点**：自己架、自己维护，不转租二手资源
 - 🚀 **全线 1.0 倍率**：没有晚高峰 3 倍率的暗坑
-- 🔒 **TLS 1.3 + 节点零日志**：安全是默认配置，不是付费解锁项
-- 🧾 **透明的边界**：能做到的写清楚
+- 🔒 **TLS 1.3 + 节点零日志 + 源站回源认证**：安全是默认配置，不是付费解锁项
+- 🗝️ **订阅凭据只存哈希**：数据库里没有可以直接拿去用的明文钥匙
+- 🧾 **透明的边界**：能做到的写清楚，做不到的也写清楚
 
-国际大厂普遍 $10+/月，我们 $4.99——该给的网络质量一分不少，不该收的品牌溢价一分不收。
+国际大厂普遍 $10+/月，我们 $4.99——该给的网络质量一分不少，不该收的品牌溢价一分不收。**安全溢价花在哪，[这里有一笔完整账](https://xn--9kqy92a0id.com/security.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-security-price)。**
 
-设备登记数不代表同时在线数；流量规则以套餐、控制台与结账页为准；退款资格与窗口以[退款政策](https://xn--9kqy92a0id.com/refund.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-refund)为准。
+设备登记数不代表同时在线数；付费套餐流量不限量，试用为 1 天 · 5GB，流量规则以套餐、控制台与结账页为准；退款资格与窗口以[退款政策](https://xn--9kqy92a0id.com/refund.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-refund)为准。
 
 ---
 
@@ -155,10 +166,24 @@ $4.99 比九块九包月的贵，比免费的更贵。**但低价和免费的代
 
 ---
 
+## 🎁 邀请好友：你省一单，他多几天
+
+在 App「我的」页或控制台邀请页复制专属邀请码 / 邀请链接：
+
+- 好友通过你的链接注册，Lite / Pro 月付首单 **5 折**，年付首年 **9 折**；
+- 好友首单付款满 14 天，你得 **30 天**（好友买年付得 **90 天**）；
+- 首位付费好友额外 **+15 天**，累计 3 位再 **+30 天**，累计 10 位再 **+180 天**，并解锁推荐官资格（可签 20%–25% 现金合同）；
+- 每年最多累计 **365 天**；奖励是会员时长，不可提现、不可转让。
+
+限定：仅限新用户；邀请码在注册时绑定，注册后不可更改；退款、拒付或刷量会扣回奖励。年付首年 9 折与月付首单 5 折以结账页实际金额为准。
+
+---
+
 ## 📚 深入阅读
 
 - [适合谁用：六类人群详解](docs/who-is-it-for.md)
 - [官方 Android App 说明与下载](docs/app.md)
+- [安全架构与匿名边界：贵在哪、做到哪一步](docs/security.md)
 - [为什么我们做安心云](docs/why-anxinyun.md)
 - [订阅链接为什么是一份"凭据"](docs/subscription-link-is-a-credential.md)
 - [常见问题](docs/faq.md)
@@ -181,5 +206,5 @@ $4.99 比九块九包月的贵，比免费的更贵。**但低价和免费的代
 
 ---
 
-> 🏠 官网：[安心云.com](https://安心云.com)
+> 🏠 官网：[xn--9kqy92a0id.com](https://xn--9kqy92a0id.com/?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-footer)
 > 本仓库仅用于技术说明与用户反馈，不含生产配置与密钥，与生产系统隔离。
