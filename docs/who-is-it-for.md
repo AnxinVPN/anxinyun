@@ -95,7 +95,7 @@
 - 一家人用同一服务，设备数抠得死死的
 
 **安心云怎么帮你**：
-- Lite **3 台**、Pro **5 台**授权设备额度，一份订阅照顾全家
+- Lite **5 台**、Pro **10 台**授权设备额度，一份订阅照顾全家
 - 每台设备各自导入同一个订阅链接，走各自的设备额度
 - 年付再省 20%–25%，折合每月一杯咖啡钱
 
@@ -118,7 +118,7 @@
 - 标准协议：VLESS + WS + TLS 1.3
 - 标准订阅格式：base64 与 Clash YAML（显式参数输出）
 - 技术透明仓库（你正在看的地方）+ 公开路线图 + 如实的边界说明
-- 想省事的直接用我们的 Android App（[v1.1.0 已发布](https://xn--9kqy92a0id.com/downloads/anxin-android-v1.1.0-arm64.apk)，底层同一套协议与节点）
+- 想省事的直接用我们的 Android App（[v1.3.13 已发布](https://xn--9kqy92a0id.com/downloads/anxin-android-v1.3.13-arm64.apk)，底层同一套协议与节点）
 - 46 个逻辑节点入口、横跨五大洲的 10 个地区，多入口自动切换
 
 **先看[订阅链接安全说明](subscription-link-is-a-credential.md)和[公开路线图](../ROADMAP.md)，再决定要不要试。**
