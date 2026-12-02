@@ -3,7 +3,7 @@
 **自建服务器、自建节点的 VPN 订阅服务。横跨五大洲 · 10 个地区 · 46 个节点入口。邮箱注册，免费试一整天再决定。**
 
 [![Telegram](https://img.shields.io/badge/Telegram-频道-2CA5E0?logo=telegram&logoColor=white)](https://t.me/anxinyun_vpn)
-[![Android](https://img.shields.io/badge/App-Android_v1.3.13_已发布-3DDC84?logo=android&logoColor=white)](https://xn--9kqy92a0id.com/downloads/anxin-android-v1.3.13-arm64.apk)
+[![Android](https://img.shields.io/badge/App-Android_v1.3.20_已发布-3DDC84?logo=android&logoColor=white)](https://xn--9kqy92a0id.com/downloads/anxin-android-v1.3.20-arm64.apk)
 
 [🌐 官网](https://xn--9kqy92a0id.com/?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-home) · [🎁 免费试用一整天](https://xn--9kqy92a0id.com/login.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-trial) · [💰 套餐价格](https://xn--9kqy92a0id.com/pricing.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-pricing) · [🛡️ 为什么更贵：安全与匿名](https://xn--9kqy92a0id.com/security.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-security) · [🧪 检测你的网络出口](https://xn--9kqy92a0id.com/tools.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-tools)
 
@@ -41,6 +41,11 @@ Netflix、Disney+ 的片单按国家切，你想看的偏偏不在本地列表�
 方案写了三页，光标停住，报错，上下文全丢。
 **安心云**：美国、日本等多地区出口，线路抖动自动切换；全程 TLS 1.3 加密。
 
+### 🎯 常用服务，钉住一条固定出口
+同一个账号的出口今天在美国、明天在日本，是平台风控里最典型的可疑信号。
+**安心云**：订阅内置 YouTube、ChatGPT、Claude、Twitter/X、Telegram、Netflix、TikTok 等 **13 个服务级策略组**。你可以给常用服务指定一个专属节点，之后它每次都从同一个出口连接；别的服务怎么切换都不影响它。
+*平台策略会变，实际可用性以平台当前规则为准。*
+
 ### ☕ 公共 Wi-Fi 上，你敢登网银吗
 同一网络里的其他人，理论上能看到你未加密的流量。
 **安心云**：你与网站之间全程加密（当前最高的 TLS 1.3），旁边的人只能看到一串解不开的数据。
@@ -51,17 +56,21 @@ Android 版已经可以下载使用了，详见下方。
 
 ---
 
-## 📱 官方 Android App（v1.3.13 已发布）
+## 📱 官方 Android App（v1.3.20 已发布）
 
 - 🔘 **一键连接**——打开就连，不碰配置文件
 - 🌍 **地区直接点**——10 个地区列表，不用记节点名
 - 📥 **订阅自动下发**——换设备不用重新折腾
+- 🎁 **App 内领试用**——注册后直接在 App 里领取 1 天免费试用（5GB），不用再开网页
 - 📊 **用量看得见**——本月已用按自然月统计，点开可看上下行与每日明细
 - 🧭 **入口自动切换**——连接前检测入口线路，某条不可达时自动换
+- 🔐 **设备管理**——「我的」页可查看全部设备与当前设备；Pro 支持单台下线或一键全部下线，Lite 入口可见但需要 Pro
+- 🛡️ **隐盾架构状态卡**——Pro 连接时显示「已开启」；流量摘要更简洁
+- 🔄 **检查更新**——有新版本会主动提醒
 - 🎁 **邀请好友**——「我的」页复制专属邀请码，好友月付首单 5 折、年付首年 9 折
 
 **现在就能装**：
-**[⬇ 下载 Android 版 v1.3.13](https://xn--9kqy92a0id.com/downloads/anxin-android-v1.3.13-arm64.apk)**（约 88 MB · Android 7.0+ · 64 位 · 正式签名）
+**[⬇ 下载 Android 版 v1.3.20](https://xn--9kqy92a0id.com/downloads/anxin-android-v1.3.20-arm64.apk)**（约 88 MB · Android 7.0+ · 64 位 · 手机与平板通用 · 正式签名）
 
 安装三步：下载 APK → 点开安装（系统提示"未知来源"时允许本次安装）→ 登录后点连接。
 
@@ -91,6 +100,43 @@ Android 版已经可以下载使用了，详见下方。
 
 ---
 
+## 💎 Lite 和 Pro 差在哪
+
+**Lite 是基础安全版，Pro 是匿名安全增强版。** 节点、流量、零日志是共同底座；Pro 多 5 台设备和 5 项专属能力。
+
+**共同底座（Lite 与 Pro 都有）**
+
+- 10 个地区 · 46 个自建节点入口
+- 流量不限量，不设流量上限
+- 13 个服务级策略组，每个服务可钉专属节点
+- Netflix / Disney+ / ChatGPT / Claude 等流媒体与 AI 工具
+- TLS 1.3 加密 · 节点零日志
+- 多入口抗封锁 · 单线故障自动切换
+- 持续维护 · 不卖终身套餐
+- 月付 / 年付，服务至订阅期结束
+
+| | Lite | Pro |
+|---|---|---|
+| 价格 | **$4.99/月**；年付 $47.88（折合 $3.99/月） | **$7.99/月**；年付 $71.88（折合 $5.99/月） |
+| 设备额度 | 5 台 | 10 台 |
+| 隐盾架构® | — | **真身隔离 · 密文寻址 · 静默熔断** |
+| 入口池 | 标准入口，多入口自动切换 | **单独一组入口，不与 Lite 共享** |
+| 设备钥匙 | 账户级订阅，所有设备共用 | **每台设备独立 UUID + 独立订阅链接** |
+| 一键止损 | — | **退出其他会话 + 撤销全部设备 + 重置订阅链接** |
+| 主题 | 默认 | **玄青主题，升级后自动切换** |
+
+**一句话看懂 Pro 的五项专属能力：**
+
+- **隐盾架构®**：网页问不到你的真实地址，查网址走加密通道，连接一断先锁网。
+- **单独一组入口**：Pro 的入口池不与 Lite 共享；入口不可用自动换另一条。
+- **每台设备一把钥匙**：手机丢了只停手机那把，电脑和平板不受影响。
+- **一键止损**：账号被盗，旧钥匙全部作废，对方立刻掉线。
+- **玄青主题**：升级后自动切换，不用手动设置。
+
+> 隐盾架构由安心云官方 App 实现；用 v2rayNG、Clash 等第三方客户端时不会自动继承这三项保护。Pro 的设备钥匙与一键止损在 App 和控制台生效。
+
+---
+
 ## 🕵️ 隐私：我们做得比说得多
 
 - **注册只要邮箱**——不要真名、不要手机号、不要身份证
@@ -98,16 +144,24 @@ Android 版已经可以下载使用了，详见下方。
 - **支持 USDT 等数字资产**——账单不经银行流水
 - **账户只留必要的**——订单、设备登记、安全事件，仅此而已
 
+**2026-12-03：Pro 上线隐盾架构®**
+
+- **真身隔离**：阻断浏览器 WebRTC/STUN 绕过 VPN 上报真实地址，网页问不到你的真实地址。
+- **密文寻址**：域名查询走加密通道，本地网络看不到你在查什么，本机解析不留记录。
+- **静默熔断**：连接一断先锁网，避免流量短暂回落真实网络，真实地址没有一秒空窗。
+
+隐盾架构不改变国内直连、国外中转的分流；它保护的是连接过程中的真实地址，不改变你在网站上的账号、Cookie 与浏览器指纹。**没有任何联网服务能保证“谁都查不到你”**，我们把能做到的做到，把边界写清楚。
+
 **2026-11-29 又把安全架构收紧了一轮：**
 
-- **后台不直接对外开放**：只有通过 Cloudflare 这道门才能进来；别人绕过它直接找后台，会被挡在门外。
+- **后台不直接对外开放**：只有先经过自建的接入网关，才能访问后台；别人绕过它直接找后台，会被挡在门外。
 - **订阅链接不存原文**：系统里只留一段对不上号的标记，就算数据被人偷走，也拼不出能直接用的链接。
-- **连接前核对身份**：地址固定在我们测过能用的入口，还会确认“是不是真的安心云”；本地网络被动手脚，也不会连到假入口。
+- **连接前核对身份**：地址固定在我们测过能用的入口，还会确认"是不是真的安心云"；本地网络被动手脚，也不会连到假入口。
 - **只记用了多少**：流量数字用来显示套餐余量；不记你访问了哪些网站、看了什么。
 
-我们不说"绝对匿名"，因为任何联网服务都做不到。我们把边界写清楚：账户侧仍会保留必要的订单、设备登记与安全事件记录（见[隐私政策](https://xn--9kqy92a0id.com/privacy.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-privacy)）；订阅地址本身仍是账户凭据，请勿公开分享。
+账户侧仍会保留必要的订单、设备登记与安全事件记录（见[隐私政策](https://xn--9kqy92a0id.com/privacy.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-privacy)）；订阅地址本身仍是账户凭据，请勿公开分享。
 
-→ [为什么安心云更贵：安全与匿名的成本](https://xn--9kqy92a0id.com/security.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-security-story) ｜ [便宜的 VPN 省掉了什么](https://xn--9kqy92a0id.com/blog-why-vpn-security-costs-more.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-security-blog)
+→ [为什么安心云更贵：安全与匿名的成本](https://xn--9kqy92a0id.com/security.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-security-story) ｜ [便宜的 VPN 省掉了什么](https://xn--9kqy92a0id.com/blog-why-vpn-security-costs-more.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-security-blog) ｜ [隐盾架构® 说明](docs/yindun-architecture.md)
 
 ---
 
@@ -120,6 +174,7 @@ Android 版已经可以下载使用了，详见下方。
 | 设备额度 | 5 台 | 10 台 |
 | 流量 | 不限量 | 不限量 |
 | 节点 | 10 地区 · 46 个入口（自建） | 同左 |
+| 安全增强 | 基础安全版 | 隐盾架构® + 独立入口池 + 每设备钥匙 + 一键止损 + 玄青主题 |
 
 $4.99 比九块九包月的贵，比免费的更贵。**但低价和免费的代价你迟早要付**：不明的日志政策、晚高峰偷偷上倍率、上游一跑路订阅就废——省下的几块钱，最后变成泄露的邮箱和重置的密码。
 
@@ -127,13 +182,13 @@ $4.99 比九块九包月的贵，比免费的更贵。**但低价和免费的代
 
 - 🏗️ **自建服务器与节点**：自己架、自己维护，不转租二手资源
 - 🚀 **全线 1.0 倍率**：没有晚高峰 3 倍率的暗坑
-- 🔒 **TLS 1.3 + 节点零日志 + 源站回源认证**：安全是默认配置，不是付费解锁项
-- 🗝️ **订阅凭据只存哈希**：数据库里没有可以直接拿去用的明文钥匙
+- 🔒 **TLS 1.3 + 节点零日志 + 连接前核对官方身份**：安全是默认配置，不是付费解锁项
+- 🗝️ **订阅链接只存对不上号的标记**：数据库里没有可以直接拿去用的明文钥匙
 - 🧾 **透明的边界**：能做到的写清楚，做不到的也写清楚
 
 国际大厂普遍 $10+/月，我们 $4.99——该给的网络质量一分不少，不该收的品牌溢价一分不收。**安全溢价花在哪，[这里有一笔完整账](https://xn--9kqy92a0id.com/security.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-security-price)。**
 
-设备登记数不代表同时在线数；付费套餐流量不限量，试用为 1 天 · 5GB，流量规则以套餐、控制台与结账页为准；退款资格与窗口以[退款政策](https://xn--9kqy92a0id.com/refund.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-refund)为准。
+付费套餐不限流量；试用为 1 天 · 5GB，只开放美国 / 日本 / 香港 3 个地区 · 各 1 个节点。套餐最长一年，也提供月付；付款完成后服务持续至订阅期结束，不支持中途退款，详见[付款与退款政策](https://xn--9kqy92a0id.com/refund.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-refund)。
 
 ---
 
@@ -146,6 +201,7 @@ $4.99 比九块九包月的贵，比免费的更贵。**但低价和免费的代
 | 时长 | **24 小时**（不是 1 小时、不是 20 分钟） |
 | 流量 | **5GB**——够你看几集剧、跑一整天工作 |
 | 设备 | 1 台 |
+| 节点 | 美国 / 日本 / 香港 3 个地区 · 各 1 个节点；付费套餐解锁全部 10 个地区 46 个节点 |
 | 要绑卡吗 | **不用** |
 | 到期会自动扣费吗 | **不会**，试用就是试用 |
 
@@ -154,7 +210,7 @@ $4.99 比九块九包月的贵，比免费的更贵。**但低价和免费的代
 ```text
 ① 邮箱注册（不用真名手机号）
 ② 验证邮箱
-③ 领取免费试用（24 小时 · 5GB · 1 台）
+③ 在 App 内或控制台领取免费试用（24 小时 · 5GB · 1 台 · 美国 / 日本 / 香港 3 个地区 · 各 1 个节点）
 ④ 拿订阅链接 → 一键导入 → 连接
 ```
 
@@ -175,6 +231,8 @@ $4.99 比九块九包月的贵，比免费的更贵。**但低价和免费的代
 - 首位付费好友额外 **+15 天**，累计 3 位再 **+30 天**，累计 10 位再 **+180 天**，并解锁推荐官资格（可签 20%–25% 现金合同）；
 - 每年最多累计 **365 天**；奖励是会员时长，不可提现、不可转让。
 
+**奖励只发给有效付费会员**：邀请人必须是有效付费会员（付费权益生效中）。试用、内部测试、从未付费或会员已过期都不计奖励。好友付款时查一次，14 天后发奖时再查一次；发奖时会员已失效，这笔奖励取消。
+
 限定：仅限新用户；邀请码在注册时绑定，注册后不可更改；退款、拒付或刷量会扣回奖励。年付首年 9 折与月付首单 5 折以结账页实际金额为准。
 
 ---
@@ -183,6 +241,7 @@ $4.99 比九块九包月的贵，比免费的更贵。**但低价和免费的代
 
 - [适合谁用：六类人群详解](docs/who-is-it-for.md)
 - [官方 Android App 说明与下载](docs/app.md)
+- [隐盾架构®：Pro 的匿名安全增强](docs/yindun-architecture.md)
 - [安全架构与匿名边界：贵在哪、做到哪一步](docs/security.md)
 - [为什么我们做安心云](docs/why-anxinyun.md)
 - [订阅链接为什么是一份"凭据"](docs/subscription-link-is-a-credential.md)
