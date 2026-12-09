@@ -1,6 +1,6 @@
 # 📱 安心云 App
 
-> 一句话：因为"复制链接、找配置、手动导入"太麻烦，我们做了个 App。**Android 版已发布（v1.3.20），iOS 在规划中。**
+> 一句话：因为"复制链接、找配置、手动导入"太麻烦，我们做了个 App。**Android 版已发布（v1.3.28），iOS 在规划中。**
 
 ---
 
@@ -38,11 +38,11 @@ App 内部使用标准协议（VLESS + WebSocket + TLS 1.3）与官方节点，�
 
 ## 下载与安装
 
-**[⬇ 下载 Android 版 v1.3.20](https://xn--9kqy92a0id.com/downloads/anxin-android-v1.3.20-arm64.apk)**
+**[⬇ 下载 Android 版 v1.3.28](https://xn--9kqy92a0id.com/downloads/anxin-android-v1.3.28-arm64.apk)**
 
 | 项目 | 说明 |
 |---|---|
-| 版本 | v1.3.20（2026-12-03 发布） |
+| 版本 | v1.3.28（2026-12-05 发布） |
 | 适用系统 | Android 7.0 及以上，64 位；手机与平板通用 |
 | 大小 | 约 88 MB（92,106,548 B） |
 | 签名 | 正式签名（CN=AnxinYun） |
@@ -59,7 +59,7 @@ App 内部使用标准协议（VLESS + WebSocket + TLS 1.3）与官方节点，�
 
 | 平台 | 状态 |
 |---|---|
-| **Android** | ✅ **已发布 v1.3.20**（真实 VpnService + sing-box 隧道，入口故障转移、设备管理、App 内领试用、检查更新） |
+| **Android** | ✅ **已发布 v1.3.28**（真实 VpnService + sing-box 隧道，入口故障转移、设备管理、App 内领试用、检查更新） |
 | **iOS** | 📋 规划中——需要 macOS 开发环境与 Apple 开发者账号（年费 $99） |
 | **Windows / macOS 桌面** | 💡 探索中——目前用 Clash Verge 体验已足够，优先级低于 iOS |
 | **应用商店上架** | 📋 待评估——官网直下是目前的主渠道 |
