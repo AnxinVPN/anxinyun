@@ -28,7 +28,7 @@ Lite 是基础安全版；Pro 是匿名安全增强版。两款共用同一套�
 付款完成后服务会一直提供到你订阅的服务期结束，期间不提供中途退款；到期后不想继续，直接不续费即可。完整规则以官网[付款与退款政策](https://xn--9kqy92a0id.com/refund.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=faq-refund)为准。建议先领 1 天试用，用真实网络试过再决定。
 
 **你们会不会跑路？**
-我们不卖终身套餐，也不做多年预充——最长只卖一年，也提供月付，随时可以停。产品持续维护更新（Android App 已到 v1.3.20），更新记录在官网、GitHub 和 Telegram 都能查。真到停止运营那天，会提前在官网和频道公告，不悄悄消失。这是运营承诺，不是永久存续的法律保证。
+我们不卖终身套餐，也不做多年预充——最长只卖一年，也提供月付，随时可以停。产品持续维护更新（Android App 已到 v1.3.28），更新记录在官网、GitHub 和 Telegram 都能查。真到停止运营那天，会提前在官网和频道公告，不悄悄消失。这是运营承诺，不是永久存续的法律保证。
 
 ## 隐私与安全
 
@@ -75,7 +75,7 @@ Pro 的每台设备有独立 UUID 和独立订阅链接。手机丢了，只停�
 ## App
 
 **有官方 App 吗？**
-有。**Android 版已发布 v1.3.20**，[点这里下载](https://xn--9kqy92a0id.com/downloads/anxin-android-v1.3.20-arm64.apk)：一键连接、10 个地区切换、登录后自动下发订阅、App 内领 1 天试用、设备管理、隐盾架构状态卡、检查更新。
+有。**Android 版已发布 v1.3.28**，[点这里下载](https://xn--9kqy92a0id.com/downloads/anxin-android-v1.3.28-arm64.apk)：一键连接、10 个地区切换、登录后自动下发订阅、App 内领 1 天试用、设备管理、隐盾架构状态卡、检查更新。
 **iOS 版在规划中**（需要 macOS 与 Apple 开发者账号），Windows/macOS 桌面端目前推荐用 Clash Verge。
 下载后建议核对 SHA-256（见 [App 说明](app.md)）。
 
