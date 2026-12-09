@@ -3,7 +3,7 @@
 **自建服务器、自建节点的 VPN 订阅服务。横跨五大洲 · 10 个地区 · 46 个节点入口。邮箱注册，免费试一整天再决定。**
 
 [![Telegram](https://img.shields.io/badge/Telegram-频道-2CA5E0?logo=telegram&logoColor=white)](https://t.me/anxinyun_vpn)
-[![Android](https://img.shields.io/badge/App-Android_v1.3.20_已发布-3DDC84?logo=android&logoColor=white)](https://xn--9kqy92a0id.com/downloads/anxin-android-v1.3.20-arm64.apk)
+[![Android](https://img.shields.io/badge/App-Android_v1.3.28_已发布-3DDC84?logo=android&logoColor=white)](https://xn--9kqy92a0id.com/downloads/anxin-android-v1.3.28-arm64.apk)
 
 [🌐 官网](https://xn--9kqy92a0id.com/?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-home) · [🎁 免费试用一整天](https://xn--9kqy92a0id.com/login.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-trial) · [💰 套餐价格](https://xn--9kqy92a0id.com/pricing.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-pricing) · [🛡️ 为什么更贵：安全与匿名](https://xn--9kqy92a0id.com/security.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-security) · [🧪 检测你的网络出口](https://xn--9kqy92a0id.com/tools.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-tools) · [📖 Clash 订阅报错自查](https://xn--9kqy92a0id.com/blog.html?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=readme-clash-help)
 
@@ -56,7 +56,7 @@ Android 版已经可以下载使用了，详见下方。
 
 ---
 
-## 📱 官方 Android App（v1.3.20 已发布）
+## 📱 官方 Android App（v1.3.28 已发布）
 
 - 🔘 **一键连接**——打开就连，不碰配置文件
 - 🌍 **地区直接点**——10 个地区列表，不用记节点名
@@ -70,7 +70,7 @@ Android 版已经可以下载使用了，详见下方。
 - 🎁 **邀请好友**——「我的」页复制专属邀请码，好友月付首单 5 折、年付首年 9 折
 
 **现在就能装**：
-**[⬇ 下载 Android 版 v1.3.20](https://xn--9kqy92a0id.com/downloads/anxin-android-v1.3.20-arm64.apk)**（约 88 MB · Android 7.0+ · 64 位 · 手机与平板通用 · 正式签名）
+**[⬇ 下载 Android 版 v1.3.28](https://xn--9kqy92a0id.com/downloads/anxin-android-v1.3.28-arm64.apk)**（约 88 MB · Android 7.0+ · 64 位 · 手机与平板通用 · 正式签名）
 
 安装三步：下载 APK → 点开安装（系统提示"未知来源"时允许本次安装）→ 登录后点连接。
 
